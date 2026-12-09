@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/dewhush/makefun-fourwords-1437-dec9/rank.svg)](https://make.fun/c/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/dewhush/makefun-fourwords-1437-dec9/reward.svg)](https://make.fun/c/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 
-> Sunday lunch at her parents', her dad asked when we'd start trying. "We weren't trying, it just—wait, she hadn't told you?"
+> Sunday lunch at her parents', her dad asked about a baby. "We weren't trying, it just happened—wait, she hadn't told you yet?"
 
 ## Why it works
 
-One context sentence puts the reader at the parents' table, mid-question. The spoken line then gives away the pregnancy, catches itself halfway, and lands the regret in the last five words — no explanation needed.
+One context sentence puts the reader at the parents' table, mid-question. The spoken line gives away the accidental pregnancy ("it just happened"), catches itself, and lands the regret on "yet" — the secret was hers to tell first.
 
 ## Run
 
